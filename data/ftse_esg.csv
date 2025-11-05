@@ -1,0 +1,13 @@
+Company,Ticker,ESG_Score,Env_Score,Soc_Score,Gov_Score,Sector
+BP p.l.c.,BP.L,38,31,41,44,Energy
+Shell plc,SHEL.L,36,29,39,40,Energy
+TotalEnergies SE,TTE,41,35,43,46,Energy
+Chevron Corporation,CVX,31,24,33,37,Energy
+Exxon Mobil Corporation,XOM,28,22,31,33,Energy
+Eni S.p.A.,ENI.MI,45,41,46,47,Energy
+Ørsted A/S,ORSTED.CO,79,81,77,74,Utilities
+"Iberdrola, S.A.",IBE.MC,74,76,73,71,Utilities
+Enel SpA,ENEL.MI,71,74,70,69,Utilities
+Brookfield Renewable Partners L.P.,BEP,76,79,72,70,Utilities
+Vestas Wind Systems A/S,VWS.CO,82,84,80,78,Industrials
+"NextEra Energy, Inc.",NEE,70,72,69,68,Utilities
